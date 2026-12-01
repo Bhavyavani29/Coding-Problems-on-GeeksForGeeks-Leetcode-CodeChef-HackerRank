@@ -18,7 +18,7 @@ print((5 + 3) < (2 * 5))
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T14:35:25.829Z  
+**Submitted:** 2026-12-01T14:35:28.962Z  
 
 ```cpp
 # solution as follows
