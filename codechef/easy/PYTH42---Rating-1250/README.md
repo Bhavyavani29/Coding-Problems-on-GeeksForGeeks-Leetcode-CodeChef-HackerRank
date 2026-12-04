@@ -20,7 +20,7 @@ print num1 + num2
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T16:55:11.843Z  
+**Submitted:** 2026-12-04T16:55:16.582Z  
 
 ```cpp
 # Solution as follows
