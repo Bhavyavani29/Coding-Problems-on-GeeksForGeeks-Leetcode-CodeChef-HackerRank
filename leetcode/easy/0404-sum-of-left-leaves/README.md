@@ -37,9 +37,9 @@ Output: 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 8.77%)  
-**Memory:** 42.8 MB (beats 55.86%)  
-**Submitted:** 2026-12-09T14:49:13.029Z  
+**Runtime:** 2 ms (beats 0.79%)  
+**Memory:** 42.7 MB (beats 55.86%)  
+**Submitted:** 2026-12-09T14:49:58.447Z  
 
 ```java
 /**
