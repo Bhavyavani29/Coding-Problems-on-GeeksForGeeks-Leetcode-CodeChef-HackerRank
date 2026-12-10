@@ -73,7 +73,7 @@ Since there is no else statement nothing happens if the condition is False. Henc
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T15:19:59.692Z  
+**Submitted:** 2026-12-10T15:20:28.504Z  
 
 ```py
 # Solution as follows
