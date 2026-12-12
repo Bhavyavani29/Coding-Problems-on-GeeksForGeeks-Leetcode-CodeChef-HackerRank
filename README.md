@@ -2,9 +2,9 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-794-blue?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Streak-44_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-12--11--2026-green?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-795-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-45_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-12--12--2026-green?style=for-the-badge)
 
 > 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
@@ -17,16 +17,16 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **398** |
-| 🟡 Medium | **308** |
+| 🟡 Medium | **309** |
 | 🔴 Hard | **11** |
-| **Total** | **794** |
+| **Total** | **795** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
 | Java | **488** |
-| Python | **148** |
+| Python | **149** |
 | JavaScript | **81** |
 | C++ | **57** |
 | SQL | **19** |
@@ -48,6 +48,6 @@
 
 <div align="center">
 
-*Last updated: 2026-12-11* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+*Last updated: 2026-12-12* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
