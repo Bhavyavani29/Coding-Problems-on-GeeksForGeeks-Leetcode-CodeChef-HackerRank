@@ -4,7 +4,7 @@ class Solution {
         int minDist = Math.abs(nums[0]);
         for (int n : nums) {
             int value = Math.abs(n);
-            if (n < minDist || value == minDist && n > closest) {
+            if (value < minDist || (value == minDist && n > closest)) {
                 closest = n;
                 minDist = value;
             }
