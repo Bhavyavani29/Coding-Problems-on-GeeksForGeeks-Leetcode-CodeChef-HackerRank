@@ -44,9 +44,9 @@ Explanation: 1 and -1 are both the closest numbers to 0, so 1 being larger is re
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-24T08:03:20.096Z  
+**Runtime:** 2 ms (beats 98.70%)  
+**Memory:** 46.6 MB (beats 22.83%)  
+**Submitted:** 2026-12-24T08:04:01.544Z  
 
 ```java
 class Solution {
@@ -55,7 +55,7 @@ class Solution {
         int minDist = Math.abs(nums[0]);
         for (int n : nums) {
             int value = Math.abs(n);
-            if (n < minDist || value == minDist && n > closest) {
+            if (value < minDist || (value == minDist && n > closest)) {
                 closest = n;
                 minDist = value;
             }
