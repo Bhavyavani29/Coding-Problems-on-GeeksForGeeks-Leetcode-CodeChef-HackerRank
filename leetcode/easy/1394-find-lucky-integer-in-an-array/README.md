@@ -49,9 +49,9 @@ Explanation: There are no lucky numbers in the array.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 46.41%)  
-**Memory:** 44.9 MB (beats 18.11%)  
-**Submitted:** 2026-12-23T16:32:43.725Z  
+**Runtime:** 6 ms (beats 46.81%)  
+**Memory:** 45.2 MB (beats 5.90%)  
+**Submitted:** 2026-12-31T09:26:49.335Z  
 
 ```java
 class Solution {
